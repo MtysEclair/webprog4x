@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Div-ek Feladat</title>
+</head>
+<body>
+
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+
+    <script>
+        
+        const divek = document.querySelectorAll('body > div');
+
+        if (divek.length === 5) {
+            
+            divek[0].textContent = "Első";
+
+            
+            divek[2].textContent = "Harmadik";
+
+            
+            divek[4].textContent = "Utolsó";
+
+            
+            divek[1].textContent = "1";
+            divek[3].textContent = "3";
+        }
+    </script>
+</body>
+</html>

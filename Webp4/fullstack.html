@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Kereső - 4.feladat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Jónás Csokigyára - Full Stack Fejlesztők</h2>
+        
+        <div class="input-group">
+            <label for="frontend">Front-end fejlesztők (pontosvesszővel elválasztva):</label>
+            <textarea id="frontend" placeholder="Pl: Zsiros B. Odon;Koaxk Abel;Heu Reka;Riz Otto"></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="backend">Back-end fejlesztők (pontosvesszővel elválasztva):</label>
+            <textarea id="backend" placeholder="Pl: Riz Otto;Rabsz Olga;Trab Antal;Koaxk Abel;Winch Eszter"></textarea>
+        </div>
+
+        <button onclick="keresesInditasa()">Fejlesztők kiszűrése</button>
+
+        <div class="result-box">
+            <h3>Eredmény (Full Stack fejlesztők):</h3>
+            <div id="eredmeny">Még nincs futtatva.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
